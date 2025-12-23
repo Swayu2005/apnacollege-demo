@@ -1,4 +1,5 @@
 # apnacollege-demo
+
 This is my first Repository.
 <br>
-Author - Swayam Jadhav
+Author - Swayam (Apna College)
